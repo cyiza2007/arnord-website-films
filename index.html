@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entertainment Form</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+      background: #ffffff;
+      color: #1f2937;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 480px;
+    }
+
+    .title-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #111827;
+      font-size: clamp(1.7rem, 6vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .form-card {
+      width: 100%;
+      padding: 28px;
+      border-radius: 16px;
+      background: #ffffff;
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.14);
+      border: 1px solid #e5e7eb;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      color: #374151;
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
+
+    input,
+    select {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      background: #ffffff;
+      color: #111827;
+      font: inherit;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    input::placeholder {
+      color: #6b7280;
+    }
+
+    input:focus,
+    select:focus,
+    button:focus {
+      outline: 3px solid rgba(37, 99, 235, 0.24);
+      outline-offset: 2px;
+    }
+
+    input:focus,
+    select:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+    }
+
+    button {
+      width: 100%;
+      min-height: 50px;
+      border: 0;
+      border-radius: 10px;
+      background: #2563eb;
+      color: #ffffff;
+      cursor: pointer;
+      font: inherit;
+      font-weight: 700;
+      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 10px 22px rgba(37, 99, 235, 0.28);
+    }
+
+    button:hover {
+      background: #1d4ed8;
+      transform: translateY(-1px);
+      box-shadow: 0 14px 28px rgba(37, 99, 235, 0.32);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    @media (max-width: 420px) {
+      body {
+        align-items: flex-start;
+        padding-top: 28px;
+      }
+
+      .title-row {
+        gap: 10px;
+        margin-bottom: 18px;
+      }
+
+      .form-card {
+        padding: 22px;
+        border-radius: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="title-row" aria-label="Entertainment Form">
+      <h1>Entertainment Form</h1>
+    </div>
+
+    <form class="form-card" action="#" method="post">
+      <div class="form-group">
+        <label for="favorite-movie">Favorite Movie</label>
+        <input type="text" id="favorite-movie" name="favorite-movie" placeholder="Enter your favorite movie">
+      </div>
+
+      <div class="form-group">
+        <label for="genre">Genre</label>
+        <select id="genre" name="genre">
+          <option value="Action">Action</option>
+          <option value="Comedy">Comedy</option>
+          <option value="Drama">Drama</option>
+          <option value="Horror">Horror</option>
+          <option value="Science Fiction">Science Fiction</option>
+          <option value="Adventure">Adventure</option>
+          <option value="Romance">Romance</option>
+          <option value="Animation">Animation</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="rating">Rating</label>
+        <select id="rating" name="rating">
+          <option value="1 Star">1 Star</option>
+          <option value="2 Stars">2 Stars</option>
+          <option value="3 Stars">3 Stars</option>
+          <option value="4 Stars">4 Stars</option>
+          <option value="5 Stars">5 Stars</option>
+        </select>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+  </main>
+</body>
+</html>
